@@ -1,8 +1,11 @@
 # AI Search Visibility Benchmarks (2026): U.S. Dental, Medical Aesthetics & Prestige Beauty
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25267294.svg)](https://doi.org/10.5281/zenodo.25267294)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Data Standard: Zero PHI](https://img.shields.io/badge/Data%20Standard-100%25%20Public%20%7C%20Zero%20PHI-2e7d32.svg)](#methodology--data-integrity)
 [![Verticals: 3](https://img.shields.io/badge/Verticals-Dental%20%7C%20MedSpa%20%7C%20Beauty-1565c0.svg)](#vertical-research-portals)
+
+> **Permanent Academic Archive (Zenodo DOI):** [`10.5281/zenodo.25267294`](https://doi.org/10.5281/zenodo.25267294) · [Zenodo Record](https://zenodo.org/records/25267294) · Concept DOI (all versions): [`10.5281/zenodo.25267293`](https://doi.org/10.5281/zenodo.25267293)
 
 Open empirical benchmark datasets, verbatim buyer prompt matrices, and reproducible multi-engine audit summaries measuring how conversational AI search engines (**ChatGPT Web Search** and **Google Gemini** with live search grounding) select, cite, and omit licensed U.S. healthcare practices and prestige beauty destinations.
 
@@ -86,7 +89,7 @@ Practice owners, agency teams, and researchers can audit visibility exposure and
 If you reference these statistics in journalism, industry reports, academic papers, or blog posts, please cite:
 
 **APA:**
-> Tianyu Tech Co. (2026). *AI Search Visibility Benchmarks (2026): U.S. Dental, Medical Aesthetics & Prestige Beauty* (Version 1.0.0) [Data set]. DentalGEO / MedSpaGEO / BeautyGEO. https://dentalgeo.si/studies
+> Tianyu Tech Co., & Carter, J. (2026). *AI Search Visibility Benchmarks (2026): U.S. Dental, Medical Aesthetics & Prestige Beauty* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25267294
 
 **BibTeX:**
 ```bibtex
@@ -95,8 +98,9 @@ If you reference these statistics in journalism, industry reports, academic pape
   title        = {{AI Search Visibility Benchmarks (2026): U.S. Dental, Medical Aesthetics \& Prestige Beauty}},
   year         = 2026,
   version      = {1.0.0},
-  publisher    = {Tianyu Tech Co. (DentalGEO / MedSpaGEO / BeautyGEO)},
-  url          = {https://dentalgeo.si/studies}
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25267294},
+  url          = {https://doi.org/10.5281/zenodo.25267294}
 }
 ```
 

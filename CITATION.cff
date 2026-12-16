@@ -3,6 +3,7 @@ message: "If you use or reference these AI search visibility benchmark datasets,
 type: dataset
 title: "AI Search Visibility Benchmarks (2026): U.S. Dental, Medical Aesthetics & Prestige Beauty"
 version: 1.0.0
+doi: "10.5281/zenodo.25267294"
 date-released: 2026-12-16
 license: CC-BY-4.0
 authors:
@@ -30,6 +31,15 @@ keywords:
 repository-code: "https://github.com/lsyu9/ai-search-visibility-benchmarks-2026"
 url: "https://dentalgeo.si/studies"
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25267294"
+    description: "Zenodo Version 1.0.0 Permanent DOI"
+  - type: doi
+    value: "10.5281/zenodo.25267293"
+    description: "Zenodo Concept DOI (resolves to latest version)"
+  - type: url
+    value: "https://zenodo.org/records/25267294"
+    description: "Zenodo Academic Archive Record"
   - type: url
     value: "https://dentalgeo.si/studies"
     description: "DentalGEO Research Hub"
