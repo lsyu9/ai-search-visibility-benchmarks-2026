@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use or reference these AI search visibility benchmark datasets, please cite this repository."
+type: dataset
+title: "AI Search Visibility Benchmarks (2026): U.S. Dental, Medical Aesthetics & Prestige Beauty"
+version: 1.0.0
+date-released: 2026-12-16
+license: CC-BY-4.0
+authors:
+  - name: "Tianyu Tech Co."
+    website: "https://dentalgeo.si"
+  - family-names: "Carter"
+    given-names: "Justin"
+    affiliation: "DentalGEO / MedSpaGEO / BeautyGEO (Tianyu Tech Co.)"
+abstract: >-
+  Open empirical benchmark datasets measuring how ChatGPT Web Search and Google Gemini
+  recommend, cite, and omit licensed U.S. dental practices (340 CMS NPI records across
+  Miami, Scottsdale, Naples, and Seattle), licensed medical aesthetics practices
+  (240 CMS NPI records across Miami, Beverly Hills, and Scottsdale), and prestige beauty
+  destinations across NYC SoHo/Tribeca and Beverly Hills/West Hollywood. Derived strictly
+  from public federal registries and timestamped public AI sessions with zero PHI.
+keywords:
+  - generative-engine-optimization
+  - ai-search-visibility
+  - chatgpt-search
+  - google-gemini
+  - dental-marketing
+  - medspa-marketing
+  - beauty-skincare-geo
+  - benchmark-dataset
+repository-code: "https://github.com/lsyu9/ai-search-visibility-benchmarks-2026"
+url: "https://dentalgeo.si/studies"
+identifiers:
+  - type: url
+    value: "https://dentalgeo.si/studies"
+    description: "DentalGEO Research Hub"
+  - type: url
+    value: "https://medspageo.si/studies"
+    description: "MedSpaGEO Research Hub"
+  - type: url
+    value: "https://beautygeo.si/studies"
+    description: "BeautyGEO Research Hub"
