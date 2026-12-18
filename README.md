@@ -105,3 +105,25 @@ If you reference these statistics in journalism, industry reports, academic pape
 ```
 
 **Press & Research Inquiries:** `hello@dentalgeo.si` | `hello@medspageo.si` | `hello@beautygeo.si`
+## December 2026 Deep-Dive Research Guides & Verified Entity Mirrors
+
+> **Cohort Transparency Note (Updated December 2026)**: The expanded DentalGEO U.S. dental implant registry covers **420 NPI-verified practices** (`201` live-probed across 5 affluent U.S. metros: Miami, Beverly Hills, Scottsdale, Naples, and Seattle), complementing the v1.0.0 Zenodo CC-BY-4.0 open benchmark release (`https://doi.org/10.5281/zenodo.25267294`).
+
+### New Open Technical Guides (DentalGEO)
+- [How to Get Your Dental Practice Recommended by ChatGPT: A 7-Point Checklist](https://dentalgeo.si/insights/how-to-get-dental-practice-recommended-by-chatgpt-checklist)
+- [Cost Per Lead for Dental Implants in 2026: Google Ads PPC vs. AI Search Citations](https://dentalgeo.si/insights/cost-per-lead-dental-implants-ppc-vs-ai-search)
+- [Why a 4.9-Star Dentist with 800+ Reviews Still Gets Skipped by Google AI Overviews](https://dentalgeo.si/insights/google-ai-overviews-dental-reviews-signals)
+- [ClearChoice vs. Private Implant Practices in AI Search: 5 Proof Signals That Win](https://dentalgeo.si/insights/clear-choice-vs-private-implant-practice-ai-search)
+- [Oral Surgeon vs. Periodontist vs. Prosthodontist: Mapping CMS NPI & Board Signals for AI Citations](https://dentalgeo.si/insights/oral-surgeon-vs-periodontist-vs-prosthodontist-ai-citations)
+
+### Open JSON-LD Schema Templates (GitHub Gists, CC-BY-4.0)
+- [Dentist + All-on-4 MedicalProcedure + FAQPage JSON-LD Template (CMS NPI Taxonomy)](https://gist.github.com/lsyu9/d550569b616f47c2dd66cbeae596147e)
+- [MedSpa MedicalBusiness + Morpheus8 JSON-LD Template](https://gist.github.com/lsyu9/7c0179bc17807a38f6c5941158452f14)
+- [2026 U.S. Healthcare & Beauty AI Visibility Summary Table](https://gist.github.com/lsyu9/e3ea7219b71fd9933c855e5f4e5443ac)
+
+### Verified Dataset Mirrors & Independent Directory Profiles
+- **Zenodo Permanent DOI**: https://doi.org/10.5281/zenodo.25267294
+- **Hugging Face Dataset**: https://huggingface.co/datasets/justinndd/us-healthcare-beauty-ai-search-benchmarks-2026
+- **Kaggle Dataset**: https://www.kaggle.com/datasets/longyu9/us-healthcare-and-beauty-ai-visibility-benchmarks
+- **Substack Research Notes**: https://aisearchbenchmarks.substack.com/
+- **Independent Profiles**: [Clutch (DentalGEO)](https://clutch.co/profile/dentalgeo) · [GoodFirms (DentalGEO)](https://www.goodfirms.co/company/dentalgeo) · [G2 (DentalGEO)](https://www.g2.com/products/dentalgeo/reviews) · [G2 (MedSpaGEO)](https://www.g2.com/products/medspageo/reviews) · [G2 (BeautyGEO)](https://www.g2.com/products/beautygeo/reviews) · [Trustpilot (DentalGEO)](https://www.trustpilot.com/review/dentalgeo.si) · [Trustpilot (MedSpaGEO)](https://www.trustpilot.com/review/medspageo.si) · [Trustpilot (BeautyGEO)](https://www.trustpilot.com/review/beautygeo.si)
