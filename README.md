@@ -144,7 +144,8 @@ If you reference these statistics in journalism, industry reports, academic pape
 - [10-Engine AI Referrer Attribution Fix (`chatgpt.com` / `perplexity.ai` / `claude.ai` / `gemini.google.com` for Umami & First-Touch)](https://gist.github.com/lsyu9/5aeeda7b2438f624cfca1dcdc4c2da87)
 - **DEV.to Engineering & Research Column (`@justincartergeo`):** https://dev.to/justincartergeo
 ### Official Research Video Walkthroughs & Channel Mirrors (December 2026)
-- **DentalGEO Official YouTube Channel (`@DentalGEO`):** https://www.youtube.com/@DentalGEO
-- **DentalGEO 340-NPI Benchmark Video Walkthrough (1080p + English CC):** [Dental GEO 2026: Why 82.6% of U.S. Dental Practices Vanish in ChatGPT Search](https://youtu.be/QC-ePQhGyIU)
+- **DentalGEO Official YouTube Channel (`@DentalGEO`):** https://www.youtube.com/@DentalGEO · Video Walkthrough (1080p + EN CC): [Dental GEO 2026: Why 82.6% of U.S. Dental Practices Vanish in ChatGPT Search](https://youtu.be/QC-ePQhGyIU)
+- **MedSpaGEO Official YouTube Channel (`@MedSpaGEO`):** https://www.youtube.com/@MedSpaGEO · Video Walkthrough (1080p + EN CC): [MedSpa GEO 2026: Why 96.25% of Miami Med Spas Are Invisible for Morpheus8 in AI](https://youtu.be/1KWT4y1OeoE)
+- **BeautyGEO Official YouTube Channel (`@BeautyGEO_SI`):** https://www.youtube.com/@BeautyGEO_SI · Video Walkthrough (1080p + EN CC): [Beauty GEO 2026: Why ChatGPT Sends 100% of NYC Facial Links to Yelp (Not You)](https://youtu.be/pTvyW4iNFLo)
 - **MedSpaGEO Independent Directory Profile (GoodFirms LIVE):** https://www.goodfirms.co/company/medspageo
 - **DEV.to Canonical Comparison Series (`#7–#10` across Dental, MedSpa & Beauty):** [BeautyGEO vs. Traditional Beauty SEO & PR Agencies (2026)](https://dev.to/justincartergeo/beautygeo-vs-traditional-beauty-seo-pr-agencies-2026-why-luxury-facial-studios-miss-chatgpt-4np2) · [Full `@justincartergeo` Archive](https://dev.to/justincartergeo)
