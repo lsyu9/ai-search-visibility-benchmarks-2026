@@ -127,3 +127,19 @@ If you reference these statistics in journalism, industry reports, academic pape
 - **Kaggle Dataset**: https://www.kaggle.com/datasets/longyu9/us-healthcare-and-beauty-ai-visibility-benchmarks
 - **Substack Research Notes**: https://aisearchbenchmarks.substack.com/
 - **Independent Profiles**: [Clutch (DentalGEO)](https://clutch.co/profile/dentalgeo) · [GoodFirms (DentalGEO)](https://www.goodfirms.co/company/dentalgeo) · [G2 (DentalGEO)](https://www.g2.com/products/dentalgeo/reviews) · [G2 (MedSpaGEO)](https://www.g2.com/products/medspageo/reviews) · [G2 (BeautyGEO)](https://www.g2.com/products/beautygeo/reviews) · [Trustpilot (DentalGEO)](https://www.trustpilot.com/review/dentalgeo.si) · [Trustpilot (MedSpaGEO)](https://www.trustpilot.com/review/medspageo.si) · [Trustpilot (BeautyGEO)](https://www.trustpilot.com/review/beautygeo.si)
+### Batch 2 High-Intent Dental GEO Research Guides (December 2026)
+- [All-on-4 Marketing Agency vs. Managed Dental GEO ($1,450/mo)](https://dentalgeo.si/insights/all-on-4-marketing-agency-vs-in-house-dental-geo)
+- [Evaluating Dental GEO Tools: Generic AI Dashboards vs. Open Clinical Benchmarks](https://dentalgeo.si/insights/dental-generative-engine-optimization-tools-benchmark)
+- [FL, CA & TX Implant AI Visibility Framework: Credentials, Benchmarks & Cost Framing](https://dentalgeo.si/insights/dental-implant-ai-visibility-florida-california-texas)
+- [How Patients Choose a Dental Implant Specialist in AI Search](https://dentalgeo.si/insights/how-patients-choose-dental-implant-specialist-ai-search)
+- [All-on-4 vs. All-on-6 Dental Implants: AI Citation & Clinical Architecture Guide](https://dentalgeo.si/insights/all-on-4-vs-all-on-6-dental-implants-ai-citation-guide)
+
+### Honest 2026 Vendor & Channel Comparison Guides (3 Verticals)
+- **DentalGEO:** [DentalGEO vs. Traditional Dental SEO Agencies (2026)](https://dentalgeo.si/compare/dentalgeo-vs-dental-seo-agency) · [DentalGEO vs. Generic AI Rank Trackers](https://dentalgeo.si/compare/dentalgeo-vs-ai-rank-trackers)
+- **MedSpaGEO:** [MedSpaGEO Channel Comparison Hub](https://medspageo.si/compare) · [MedSpaGEO vs. Traditional MedSpa SEO Agencies (2026)](https://medspageo.si/compare/medspageo-vs-medspa-seo-agency)
+- **BeautyGEO:** [BeautyGEO vs. Traditional Beauty SEO Agencies (2026)](https://beautygeo.si/compare/beautygeo-vs-beauty-seo-agency)
+
+### Additional Open Templates & Analytics Utilities (GitHub Gists, CC-BY-4.0 / MIT)
+- [BeautySalon & Luxury Facial Studio JSON-LD `@graph` Template](https://gist.github.com/lsyu9/3ac0db5f23a5524a10c36a626ce01950)
+- [10-Engine AI Referrer Attribution Fix (`chatgpt.com` / `perplexity.ai` / `claude.ai` / `gemini.google.com` for Umami & First-Touch)](https://gist.github.com/lsyu9/5aeeda7b2438f624cfca1dcdc4c2da87)
+- **DEV.to Engineering & Research Column (`@justincartergeo`):** https://dev.to/justincartergeo
