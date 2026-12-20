@@ -143,3 +143,8 @@ If you reference these statistics in journalism, industry reports, academic pape
 - [BeautySalon & Luxury Facial Studio JSON-LD `@graph` Template](https://gist.github.com/lsyu9/3ac0db5f23a5524a10c36a626ce01950)
 - [10-Engine AI Referrer Attribution Fix (`chatgpt.com` / `perplexity.ai` / `claude.ai` / `gemini.google.com` for Umami & First-Touch)](https://gist.github.com/lsyu9/5aeeda7b2438f624cfca1dcdc4c2da87)
 - **DEV.to Engineering & Research Column (`@justincartergeo`):** https://dev.to/justincartergeo
+### Official Research Video Walkthroughs & Channel Mirrors (December 2026)
+- **DentalGEO Official YouTube Channel (`@DentalGEO`):** https://www.youtube.com/@DentalGEO
+- **DentalGEO 340-NPI Benchmark Video Walkthrough (1080p + English CC):** [Dental GEO 2026: Why 82.6% of U.S. Dental Practices Vanish in ChatGPT Search](https://youtu.be/QC-ePQhGyIU)
+- **MedSpaGEO Independent Directory Profile (GoodFirms LIVE):** https://www.goodfirms.co/company/medspageo
+- **DEV.to Canonical Comparison Series (`#7–#10` across Dental, MedSpa & Beauty):** [BeautyGEO vs. Traditional Beauty SEO & PR Agencies (2026)](https://dev.to/justincartergeo/beautygeo-vs-traditional-beauty-seo-pr-agencies-2026-why-luxury-facial-studios-miss-chatgpt-4np2) · [Full `@justincartergeo` Archive](https://dev.to/justincartergeo)
