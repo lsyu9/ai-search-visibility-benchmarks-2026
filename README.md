@@ -149,3 +149,10 @@ If you reference these statistics in journalism, industry reports, academic pape
 - **BeautyGEO Official YouTube Channel (`@BeautyGEO_SI`):** https://www.youtube.com/@BeautyGEO_SI · Video Walkthrough (1080p + EN CC): [Beauty GEO 2026: Why ChatGPT Sends 100% of NYC Facial Links to Yelp (Not You)](https://youtu.be/pTvyW4iNFLo)
 - **MedSpaGEO Independent Directory Profile (GoodFirms LIVE):** https://www.goodfirms.co/company/medspageo
 - **DEV.to Canonical Comparison Series (`#7–#10` across Dental, MedSpa & Beauty):** [BeautyGEO vs. Traditional Beauty SEO & PR Agencies (2026)](https://dev.to/justincartergeo/beautygeo-vs-traditional-beauty-seo-pr-agencies-2026-why-luxury-facial-studios-miss-chatgpt-4np2) · [Full `@justincartergeo` Archive](https://dev.to/justincartergeo)
+
+### Wave K–L Updates (2026-12-21)
+- **Public GitHub Gist #7 (MedSpa Medical Director CMS NPI + Morpheus8/Botox JSON-LD Blueprint):** https://gist.github.com/lsyu9/4c2a73339c7c716ced19322aa64faddc
+- **Public GitHub Gist #8 (Luxury Facial Studio BeautySalon OfferCatalog + Esthetician JSON-LD Blueprint):** https://gist.github.com/lsyu9/2601ebe89e88df11a67bb51f0764b997
+- **DEV.to #11 (Zero-CLS VideoObject + Organization Entity Disambiguation JSON-LD Blueprint):** https://dev.to/justincartergeo/how-to-ship-zero-cls-videoobject-organization-entity-disambiguation-json-ld-for-local-ai-search-adh
+- **DEV.to #12 (Physician Medical Director NPI Schema & Zero-CLS Video Facades for Med Spas):** https://dev.to/justincartergeo/physician-medical-director-npi-schema-zero-cls-video-facades-engineering-local-ai-citations-for-257l
+- **Live Zero-CLS Study Video Walkthrough Facades:** [MedSpaGEO Miami Study (1280x720 Click-to-Play)](https://medspageo.si/studies/miami-medspa) · [BeautyGEO NYC SoHo Study (1280x720 Click-to-Play)](https://beautygeo.si/studies/nyc-soho-facial-studios)
